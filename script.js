@@ -1,4 +1,4 @@
-console.log ("js is connected")
+console.log ("js is connected");
 alert("hi welcome to my game");
 let ppp = prompt("what is your race?");
 console.log(ppp);
@@ -10,7 +10,6 @@ else {
     alert("not human go home;[")
     alert("Welcome back, adventurer, we gon slime the monster king and segregaing all monsters twin")
 }
-document.getElementById("output").innerHTML = "welcome to my page " ;
 let ppw = prompt("what is your race?");
 console.log(ppp);
 if (ppp === "human") {
@@ -18,4 +17,5 @@ if (ppp === "human") {
 }
 else {
     alert(" not human;[ go home")
-}
+alert("you do it good job, now we gon play some games you ready?")
+} 
