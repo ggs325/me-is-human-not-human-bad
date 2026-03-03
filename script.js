@@ -11,7 +11,11 @@ if (ppp === "human") {
 } else {
     alert("not human go home;[")
     alert("Welcome back, adventurer, we gon slime the monster king and segregaing all monsters twin")
-alert("you dotn have to do this you can go home with 50$")
+let bhg = prompt("you dotn have to do this you can go home with 50$")
+console.log(bhg)
+if (bhg === "no")
+    if (bhg === "yes")
+alert("we dont cara you have no choice so how sad");
     let swordRoll = Math.floor(Math.random() * 100) + 1;
 
     swordRoll <= 2 ? alert("you got the sword in the dungeon and you are going to die and you are going to die and die and die and die and die") : alert("");
@@ -26,7 +30,7 @@ else {
     alert(" not human;[ go home")
 alert("you do it good job, now we gon play some games you ready?")
 alert("you won good boy as the game siad you get 100$ ")
-alert("you are not good yay") 
+alert("you are not good yay and we know where you live and we are going to your house so you better not be cheating we will kill your family in the moest painfull way possible . ") 
  throw "you won";} 
 
  alert("you got the sword in the dungeon and you are going to die and you are going to die and die and die and die and die")
