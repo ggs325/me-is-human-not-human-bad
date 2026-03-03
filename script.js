@@ -4,9 +4,9 @@ let ppp = prompt("what is your race?").trim().toLowerCase();
 console.log(ppp);
 if (ppp === "human") {
     alert("welcome back human"); 
+    alert("you not good at the game you are going give me your soul");
     alert("you loos the game you will go to the dungeon and git no loot and die and no food")
-    alert("you not good at the game you are going give me his soul");
-    throw "You lost"; 
+     throw "You lost"; 
    
 } else {
     alert("not human go home;[")
@@ -14,7 +14,6 @@ if (ppp === "human") {
 let bhg = prompt("you dotn have to do this you can go home with 50$")
 console.log(bhg)
 if (bhg === "no")
-    if (bhg === "yes")
 alert("we dont cara you have no choice so how sad");
     let swordRoll = Math.floor(Math.random() * 100) + 1;
 
